@@ -1,0 +1,37 @@
+
+# Python virtual environments
+minivllm-env/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# CMake build files
+build/
+cmake-build-*/
+
+# Compiled binaries
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+
+# Model weights
+models/*.gguf
+models/*.bin
+models/*.safetensors
+
+# Python test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
